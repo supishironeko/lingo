@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6FAF7"/>
+      <stop offset="100%" stop-color="#CFF5EE"/>
+    </linearGradient>
+    <linearGradient id="body" x1="120" y1="80" x2="400" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="256" y1="230" x2="256" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#FACC15"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <ellipse cx="256" cy="442" rx="116" ry="22" fill="#0F766E" fill-opacity="0.14"/>
+  <!-- Wings -->
+  <path d="M148 256 C64 210, 42 284, 92 330 C118 352, 150 334, 168 304 Z" fill="#0D9488" stroke="#0A5C56" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M364 256 C448 210, 470 284, 420 330 C394 352, 362 334, 344 304 Z" fill="#0D9488" stroke="#0A5C56" stroke-width="11" stroke-linejoin="round"/>
+  <!-- Crest -->
+  <path d="M234 106 C220 56, 266 44, 274 92 C292 56, 322 74, 296 114 Z" fill="#0D9488" stroke="#0A5C56" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Body -->
+  <ellipse cx="256" cy="266" rx="142" ry="158" fill="url(#body)" stroke="#0A5C56" stroke-width="12"/>
+  <!-- Belly -->
+  <ellipse cx="256" cy="324" rx="92" ry="88" fill="url(#belly)"/>
+  <path d="M188 282 Q222 256 256 274 Q290 256 324 282" fill="#FEF08A"/>
+  <!-- Cheeks -->
+  <ellipse cx="168" cy="244" rx="22" ry="14" fill="#FB7185" fill-opacity="0.48"/>
+  <ellipse cx="344" cy="244" rx="22" ry="14" fill="#FB7185" fill-opacity="0.48"/>
+  <!-- Eyes -->
+  <circle cx="198" cy="212" r="25" fill="#132A2E"/>
+  <circle cx="190" cy="203" r="9" fill="#FFFFFF"/>
+  <circle cx="314" cy="212" r="25" fill="#132A2E"/>
+  <circle cx="306" cy="203" r="9" fill="#FFFFFF"/>
+  <!-- Small Beak -->
+  <path d="M230 234 Q256 220 282 234 L256 274 Z" fill="#F59E0B" stroke="#9A3412" stroke-width="8" stroke-linejoin="round"/>
+</svg>

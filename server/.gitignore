@@ -1,0 +1,7 @@
+node_modules/
+models/
+certs/
+runtime/
+.cache/
+*.log
+tmp-test-*.wav

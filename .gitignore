@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Environment files, private keys and local authentication
+.env
+.env.*
+*.env
+.npmrc
+.netrc
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+*.jks
+
+# Local recordings, backups and learning data
+lingo-backup-*.json
+lingo-corrupt-backup-*.txt
+*.wav
+*.webm
+*.m4a
+*.sqlite*
+*.db
+*.db-*
+*.part
+
+# Internal planning and review notes
+/docs/MASTER-PROMPT.md
+/docs/REVIEW-*.md
+
+# Local models, binaries, and runtime data
+models/
+server/models/
+server/bin/
+server/certs/
+server/data/
+*.gguf
+*.bin
+*.onnx
+
+# Logs & caches
+logs/
+*.log
+npm-debug.log*
+.vite/
+coverage/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
